@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Vignette</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">Library</string>
+    <string name="nav_drill">Drill</string>
+    <string name="nav_stats">Stats</string>
+
+    <!-- Offline & Status -->
+    <string name="offline_pill_label">Offline — Local Vault Active</string>
+    <string name="online_pill_label">Online — Gemini Ready</string>
+    <string name="ready_offline_badge">Ready Offline</string>
+
+    <!-- Library -->
+    <string name="library_title">Vignette</string>
+    <string name="library_subtitle">Offline Study Vault</string>
+    <string name="fab_import_notes">Import Notes</string>
+    <string name="import_disabled_offline">Connect to the internet to generate new modules with Gemini.</string>
+    <string name="empty_library_title">Your Local Vault is Empty</string>
+    <string name="empty_library_subtitle">Import a PDF chapter or paste lecture notes while online to build offline modules and scenario drills.</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_delete_module">Delete module</string>
+    <string name="cd_vault_banner">Vignette minimalist study vault illustration</string>
+
+    <!-- Import Sheet -->
+    <string name="import_sheet_title">Import &amp; Generate Module</string>
+    <string name="import_source_pdf">PDF Document</string>
+    <string name="import_source_text">Paste Text</string>
+    <string name="import_pick_pdf">Select PDF File</string>
+    <string name="import_change_pdf">Change PDF</string>
+    <string name="import_page_range_label">Page Range</string>
+    <string name="import_page_all">All Pages</string>
+    <string name="import_page_custom">Custom Range</string>
+    <string name="import_subject_label">Subject Tag</string>
+    <string name="import_difficulty_label">Difficulty Tier</string>
+    <string name="import_question_count_label">Question Count</string>
+    <string name="import_generate_button">Generate Offline Module</string>
+    <string name="import_retry_button">Retry Generation</string>
+
+    <!-- Reader -->
+    <string name="reader_drill_section">Drill This Section</string>
+    <string name="reader_mark_completed">Mark Completed</string>
+    <string name="reader_completed">Completed</string>
+    <string name="reader_high_yield_notes">High-Yield Notes</string>
+    <string name="reader_key_mechanisms">Key Mechanisms &amp; Terms</string>
+    <string name="cd_navigate_back">Navigate back</string>
+
+    <!-- Drill -->
+    <string name="drill_title">Drill Engine</string>
+    <string name="drill_mode_tutor">Tutor Mode</string>
+    <string name="drill_mode_exam">Exam Mode</string>
+    <string name="drill_weak_spots">Weak Spots Drill</string>
+    <string name="drill_strike_hint">Long-press an option to strike through</string>
+    <string name="drill_next_question">Next Question</string>
+    <string name="drill_finish_session">Finish Session</string>
+    <string name="drill_core_explanation">Core Explanation</string>
+    <string name="drill_distractor_breakdown">Distractor Breakdown</string>
+    <string name="cd_flag_question">Flag question for review</string>
+    <string name="cd_close_drill">Exit drill session</string>
+
+    <!-- Stats & Settings -->
+    <string name="stats_title">Stats &amp; Review</string>
+    <string name="stats_accuracy">Accuracy</string>
+    <string name="stats_drilled">Drilled</string>
+    <string name="stats_streak">Daily Streak</string>
+    <string name="stats_weakest_sections">Weakest Sections</string>
+    <string name="stats_drill_missed">Drill Missed Questions</string>
+    <string name="settings_title">Preferences &amp; Vault</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="settings_font_label">Reading Font Size</string>
+    <string name="settings_export_vault">Export Local Vault (JSON)</string>
+    <string name="settings_restore_sample">Restore Sample Module</string>
+    <string name="settings_clear_data">Clear All Local Data</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Vignette",
+  "description": "Offline-first Android study and exam-drill app powered by Gemini structured parsing and Room local storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
